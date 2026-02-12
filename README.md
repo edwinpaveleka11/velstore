@@ -1,4 +1,4 @@
-# 🛍️ LuxeShop - Premium E-Commerce Platform
+# 🛍️ VelStore - Premium E-Commerce Platform
 
 A modern, full-featured e-commerce application built with Next.js 14, TypeScript, and Tailwind CSS.
 
@@ -200,7 +200,7 @@ This is a portfolio project. Feel free to use it as inspiration for your own pro
 
 ## 👤 Author
 
-Your Name - [Your Portfolio/LinkedIn]
+Edwin Pavel Ekapagliuca - [Your Portfolio/LinkedIn]
 
 ## 🙏 Acknowledgments
 
